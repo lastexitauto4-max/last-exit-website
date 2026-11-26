@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+# raw Flow downloads — the site uses the scrub-ready copies in /videos
+assets/*.mp4
+assets/*.mov

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Last Exit — Auto Spa</title>
+  <meta name="description" content="Last Exit Auto Spa — wash, foam, paint correction, ceramic coating and interior detailing. Scroll to wash it." />
+  <meta name="theme-color" content="#070707" />
+  <link rel="icon" href="assets/mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader">
+    <img src="assets/logo.png" alt="Last Exit" class="loader__logo" />
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <p class="loader__txt mono">WARMING UP THE PRESSURE WASHER <span id="loaderPct">0</span>%</p>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand"><img src="assets/logo.png" alt="Last Exit Auto Spa" /></a>
+    <nav class="nav__links">
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#book" class="btn btn--sm">Book now</a>
+  </header>
+
+  <!-- Scene progress rail -->
+  <aside class="rail" id="rail" aria-hidden="true"></aside>
+
+  <main id="top">
+
+    <!-- ============ SCROLL SCENES ============
+         Each scene = tall section + sticky 100vh stage.
+         data-src : the video file (replace files in /videos with your Flow renders)
+         data-len : how many viewport-heights of scrolling the scene lasts
+         Text beats use data-in / data-out = scene progress (0 → 1) where they show. -->
+
+    <!-- Wash scene: one continuous shot, water blasts the mud off as you scroll. -->
+    <section class="scene" data-src="videos/01-wash.mp4" data-len="5" data-label="Wash">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-wash.jpg" aria-label="Water blasts the mud off a red SUV"></video>
+        <div class="shade"></div>
+        <div class="beat beat--hero" data-in="0" data-out="0.15">
+          <p class="kicker mono">LAST EXIT · AUTO SPA</p>
+          <h1 class="hl"><span>Scroll to</span><span class="ol">wash it.</span></h1>
+          <p class="sub">The last stop your car makes before it looks brand new.</p>
+        </div>
+        <div class="beat beat--right" data-in="0.84" data-out="1.01">
+          <p class="kicker mono">01 — EXTERIOR WASH</p>
+          <h2 class="hl"><span>Mud in.</span><span class="ol">Mirror out.</span></h2>
+          <p class="sub">pH-neutral shampoo, two-bucket method, zero scratches.</p>
+        </div>
+        <div class="scroll-hint" data-in="0" data-out="0.12"><span></span>SCROLL</div>
+      </div>
+    </section>
+
+    <section class="scene" data-src="videos/02-foam.mp4" data-len="4" data-label="Foam">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-foam.jpg" aria-label="Snow foam blankets a red SUV"></video>
+        <div class="shade"></div>
+        <div class="beat beat--left" data-in="0.2" data-out="0.95">
+          <p class="kicker mono">02 — SNOW FOAM</p>
+          <h2 class="hl"><span>Drown it</span><span class="ol">in foam.</span></h2>
+          <p class="sub">Thick snow foam lifts grit off the paint before anything touches it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-src="videos/03-correction.mp4" data-len="4" data-label="Correct">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-correction.jpg" aria-label="A machine polisher removes swirl marks from red paint"></video>
+        <div class="shade"></div>
+        <div class="beat beat--left" data-in="0.02" data-out="0.42">
+          <p class="kicker mono">03 — PAINT CORRECTION</p>
+          <h2 class="hl"><span>Look</span><span class="ol">closer.</span></h2>
+          <p class="sub">Under a bright light, every swirl shows.</p>
+        </div>
+        <div class="beat beat--right" data-in="0.72" data-out="1.01">
+          <h2 class="hl"><span>Swirls out.</span><span class="ol">Glass on.</span></h2>
+          <p class="sub">Multi-stage machine polish restores depth you forgot your paint had.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-src="videos/04-ceramic.mp4" data-len="3" data-label="Ceramic">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-ceramic.jpg" aria-label="Water beads up and rolls off a ceramic-coated red hood"></video>
+        <div class="shade"></div>
+        <div class="beat beat--left" data-in="0.12" data-out="0.92">
+          <p class="kicker mono">04 — CERAMIC COATING</p>
+          <h2 class="hl"><span>Water</span><span class="ol">fears it.</span></h2>
+          <p class="sub">A hard ceramic layer that beads rain and shrugs off dirt for years.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-src="videos/05-interior.mp4" data-len="3.5" data-label="Interior">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-interior.jpg" aria-label="Steam drifts through a spotless beige leather interior"></video>
+        <div class="shade"></div>
+        <div class="beat beat--left" data-in="0.1" data-out="0.92">
+          <p class="kicker mono">05 — INTERIOR DETAIL</p>
+          <h2 class="hl"><span>Inside</span><span class="ol">too.</span></h2>
+          <p class="sub">Steam, extraction and leather care. Smells like the showroom again.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-src="videos/06-reveal.mp4" data-len="4" data-label="Reveal">
+      <div class="stage">
+        <video muted playsinline preload="auto" poster="img/poster-reveal.jpg" aria-label="The clean red SUV in the studio as the door opens to golden light"></video>
+        <div class="shade"></div>
+        <div class="beat beat--left" data-in="0.42" data-out="1.01">
+          <p class="kicker mono">06 — HANDOVER</p>
+          <h2 class="hl"><span>Keys back.</span><span class="ol">Jaw drops.</span></h2>
+          <p class="sub">You see the price before we start. No surprises — only the good kind.</p>
+          <a href="#book" class="btn">Book your detail</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>WASH</span><i></i><span>FOAM</span><i></i><span>POLISH</span><i></i><span>CERAMIC</span><i></i><span>INTERIOR</span><i></i><span>WASH</span><i></i><span>FOAM</span><i></i><span>POLISH</span><i></i><span>CERAMIC</span><i></i><span>INTERIOR</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="block" id="services">
+      <div class="block__head reveal">
+        <p class="kicker mono">WHAT WE DO</p>
+        <h2 class="hl hl--sm"><span>Every inch.</span><span class="ol">Every time.</span></h2>
+      </div>
+      <div class="cards" id="serviceCards"></div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="stat reveal"><b data-count="2500">0</b><small>+</small><span>Cars detailed</span></div>
+      <div class="stat reveal"><b data-count="9">0</b><small>H</small><span>Max correction time</span></div>
+      <div class="stat reveal"><b data-count="5">0</b><small>YR</small><span>Ceramic protection</span></div>
+      <div class="stat reveal"><b data-count="100">0</b><small>%</small><span>Hand finished</span></div>
+    </section>
+
+    <!-- ============ PACKAGES ============ -->
+    <section class="block" id="packages">
+      <div class="block__head reveal">
+        <p class="kicker mono">PACKAGES</p>
+        <h2 class="hl hl--sm"><span>Pick your</span><span class="ol">exit.</span></h2>
+      </div>
+      <div class="pkgs" id="pkgs"></div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="block" id="process">
+      <div class="block__head reveal">
+        <p class="kicker mono">HOW IT WORKS</p>
+        <h2 class="hl hl--sm"><span>Four steps.</span><span class="ol">Zero stress.</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><em>01</em><h3>Book</h3><p>Pick a package and a time slot. We confirm on WhatsApp.</p></li>
+        <li class="reveal"><em>02</em><h3>Inspect</h3><p>We walk around the car with you under the light and agree the price.</p></li>
+        <li class="reveal"><em>03</em><h3>Detail</h3><p>Your car gets the full treatment. Progress photos sent on request.</p></li>
+        <li class="reveal"><em>04</em><h3>Exit</h3><p>Final walkaround, keys back, and you drive out on the last exit.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ BOOK ============ -->
+    <section class="book" id="book">
+      <div class="book__copy reveal">
+        <p class="kicker mono">BOOK YOUR DETAIL</p>
+        <h2 class="hl hl--sm"><span>Your car's</span><span class="ol">last exit.</span></h2>
+        <p class="sub">Send the form and it opens WhatsApp with your booking already written. We reply fast.</p>
+      </div>
+      <form class="form reveal" id="bookForm">
+        <label>Name<input name="name" required autocomplete="name" /></label>
+        <label>Phone<input name="phone" required inputmode="tel" autocomplete="tel" /></label>
+        <label>Vehicle<input name="vehicle" placeholder="e.g. Toyota Prius 2018" required /></label>
+        <label>Package<select name="pkg" id="pkgSelect"></select></label>
+        <label>Preferred date<input type="date" name="date" required /></label>
+        <label class="full">Notes<textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label>
+        <button class="btn full" type="submit">Send booking on WhatsApp</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot" id="contact">
+    <img src="assets/logo.png" alt="Last Exit" class="foot__logo" />
+    <div class="foot__cols">
+      <div><p class="mono">FIND US</p><p id="fAddress"></p></div>
+      <div><p class="mono">OPEN</p><p id="fHours"></p></div>
+      <div><p class="mono">TALK</p><p><a id="fPhone"></a><br /><a id="fInsta" target="_blank" rel="noopener">Instagram</a></p></div>
+    </div>
+    <p class="foot__copy mono">© <span id="yr"></span> LAST EXIT AUTO SPA</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
